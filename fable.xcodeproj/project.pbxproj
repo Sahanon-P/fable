@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3C970E692F5CE46F008D4BC3 /* MarkdownUI in Frameworks */ = {isa = PBXBuildFile; productRef = 3C970E682F5CE46F008D4BC3 /* MarkdownUI */; };
+		3C970E6C2F5CE494008D4BC3 /* Highlighter in Frameworks */ = {isa = PBXBuildFile; productRef = 3C970E6B2F5CE494008D4BC3 /* Highlighter */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3C970E462F5CE138008D4BC3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +34,22 @@
 		3C970E4F2F5CE138008D4BC3 /* fableUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fableUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3C970E6E2F5CE611008D4BC3 /* Exceptions for "fable" folder in "fable" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3C970E2F2F5CE137008D4BC3 /* fable */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3C970E322F5CE137008D4BC3 /* fable */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3C970E6E2F5CE611008D4BC3 /* Exceptions for "fable" folder in "fable" target */,
+			);
 			path = fable;
 			sourceTree = "<group>";
 		};
@@ -52,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3C970E692F5CE46F008D4BC3 /* MarkdownUI in Frameworks */,
+				3C970E6C2F5CE494008D4BC3 /* Highlighter in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,10 +95,10 @@
 		3C970E272F5CE137008D4BC3 = {
 			isa = PBXGroup;
 			children = (
-				3C970E322F5CE137008D4BC3 /* fable */,
 				3C970E482F5CE138008D4BC3 /* fableTests */,
 				3C970E522F5CE138008D4BC3 /* fableUITests */,
 				3C970E312F5CE137008D4BC3 /* Products */,
+				3C970E322F5CE137008D4BC3 /* fable */,
 			);
 			sourceTree = "<group>";
 		};
@@ -112,6 +132,8 @@
 			);
 			name = fable;
 			packageProductDependencies = (
+				3C970E682F5CE46F008D4BC3 /* MarkdownUI */,
+				3C970E6B2F5CE494008D4BC3 /* Highlighter */,
 			);
 			productName = fable;
 			productReference = 3C970E302F5CE137008D4BC3 /* fable.app */;
@@ -195,6 +217,10 @@
 			);
 			mainGroup = 3C970E272F5CE137008D4BC3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3C970E672F5CE46F008D4BC3 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */,
+				3C970E6A2F5CE494008D4BC3 /* XCRemoteSwiftPackageReference "HighlighterSwift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3C970E312F5CE137008D4BC3 /* Products */;
 			projectDirPath = "";
@@ -271,6 +297,8 @@
 /* Begin XCBuildConfiguration section */
 		3C970E572F5CE138008D4BC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -334,6 +362,8 @@
 		};
 		3C970E582F5CE138008D4BC3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -390,6 +420,8 @@
 		};
 		3C970E5A2F5CE138008D4BC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -399,6 +431,9 @@
 				DEVELOPMENT_TEAM = 5FBKX7576T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = fable/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Fable needs mic access to hear you";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Fable uses speech recognition to understand you";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -419,6 +454,8 @@
 		};
 		3C970E5B2F5CE138008D4BC3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -428,6 +465,9 @@
 				DEVELOPMENT_TEAM = 5FBKX7576T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = fable/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Fable needs mic access to hear you";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Fable uses speech recognition to understand you";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -448,6 +488,8 @@
 		};
 		3C970E5D2F5CE138008D4BC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -467,6 +509,8 @@
 		};
 		3C970E5E2F5CE138008D4BC3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -486,6 +530,8 @@
 		};
 		3C970E602F5CE138008D4BC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -503,6 +549,8 @@
 		};
 		3C970E612F5CE138008D4BC3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 3C970E322F5CE137008D4BC3 /* fable */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -558,6 +606,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3C970E672F5CE46F008D4BC3 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gonzalezreal/swift-markdown-ui";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.4.1;
+			};
+		};
+		3C970E6A2F5CE494008D4BC3 /* XCRemoteSwiftPackageReference "HighlighterSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/smittytone/HighlighterSwift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3C970E682F5CE46F008D4BC3 /* MarkdownUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3C970E672F5CE46F008D4BC3 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */;
+			productName = MarkdownUI;
+		};
+		3C970E6B2F5CE494008D4BC3 /* Highlighter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3C970E6A2F5CE494008D4BC3 /* XCRemoteSwiftPackageReference "HighlighterSwift" */;
+			productName = Highlighter;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3C970E282F5CE137008D4BC3 /* Project object */;
 }
